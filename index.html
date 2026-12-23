@@ -566,7 +566,7 @@
 
         <div class="card">
             <h2>Nothing leaves<br>your phone</h2>
-            <p>Zero networking code. No analytics. No cloud sync. Photos are referenced by pointer, never copied. This isn't a privacy policy — it's a privacy architecture.</p>
+            <p>Zero networking code. No analytics. No cloud sync. Your originals are never copied or uploaded: Culla only keeps a reference to each one. This isn't a privacy policy — it's a privacy architecture.</p>
         </div>
 
         <div class="card">
@@ -614,7 +614,7 @@
 
         <h3>Your photos stay on<br>your device. Always.</h3>
 
-        <p>Culla is designed from the ground up to keep your memories private. There is no server, no account, no analytics, and no way for any data to leave your device — because no such code exists in the app.</p>
+        <p>Culla is designed from the ground up to keep your memories private. There is no server, no account and no analytics, and the app has no code to send your data anywhere. A photo only leaves your device if you choose to share it yourself.</p>
 
         <p>This policy applies to Culla for iOS, developed by Alejandro Gómez Urrea.</p>
 
@@ -626,14 +626,17 @@
         <h4><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="16" height="12" rx="2"/><circle cx="7" cy="9" r="1.5"/><path d="M18 14l-4-4-6 6"/></svg>Photo library access</h4>
         <ul>
             <li>Culla requests access to your photo library solely to display and organize photos on-device.</li>
-            <li>Photos are referenced by asset identifier only — they are never copied, moved, or uploaded.</li>
+            <li>Culla keeps a reference to each photo, never a copy of the original, and it never uploads anything.</li>
+            <li>The calendar keeps small thumbnails in a temporary cache on your device, so it opens quickly. iOS can clear them at any time.</li>
+            <li>If a photo is stored in iCloud, iOS downloads it so that Culla can show it to you.</li>
             <li>You can revoke access at any time in iOS Settings.</li>
         </ul>
 
         <h4><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="10" height="16" rx="2"/><line x1="9" y1="15" x2="11" y2="15"/></svg>Data storage</h4>
         <ul>
-            <li>Sorting metadata (gallery names, asset identifiers) is stored locally using SwiftData.</li>
-            <li>This data never leaves your device and is removed when you uninstall the app.</li>
+            <li>Your galleries, your trash and your statistics are stored locally using SwiftData, along with the identifiers of the photos in them.</li>
+            <li>To find clutter, such as blurry shots and screenshots, Culla checks photos on your device and keeps the results there.</li>
+            <li>This data never leaves your device, except inside your own iPhone backups, and it is removed when you uninstall the app.</li>
         </ul>
 
         <h4><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2l6 3v5c0 3.5-2.5 6.5-6 8-3.5-1.5-6-4.5-6-8V5l6-3z"/><path d="M7.5 10l2 2 3.5-3.5"/></svg>Third parties</h4>
@@ -645,7 +648,7 @@
         <p>If this policy ever changes, the updated version will be posted at this URL. As long as Culla remains local-only, this policy will remain the same.</p>
 
         <p class="privacy-meta">
-            Last updated: March 2026 &middot;
+            Last updated: December 2026 &middot;
             Questions? <a href="mailto:agomezurrea@gmail.com">agomezurrea@gmail.com</a>
         </p>
 
